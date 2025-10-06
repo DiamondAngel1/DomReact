@@ -1,0 +1,21 @@
+.clock-container {
+    text-align: center;
+    padding: 2rem;
+    background-color: #8e8e8e;
+    min-height: 100vh;
+}
+
+.clock-time {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 5rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    -webkit-text-stroke: 2px white;
+    text-shadow: 0 0 20px rgba(10, 175, 230, 1),  0 0 20px rgba(10, 175, 230, 0);
+}
