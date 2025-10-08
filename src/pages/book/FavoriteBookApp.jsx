@@ -1,24 +1,53 @@
-import MovieCard from "./MovieCard";
-import "./MovieStyles.css";
+import BookCard from "./BookCard";
+import "./BookStyles.css";
+import Sun from "./sun.png";
+import Moon from "./moon.png";
+import {useEffect, useState} from "react";
 
-const FavoriteMovie = () => {
-    const movie = {
-        title: "1 + 1",
-        director: "Олівє Накаш, Ерік Толедано",
-        year: 2011,
-        studio: "1+1 Production",
-        poster: "data:image/jpeg;base64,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",
-        genre: "Комедія, драма",
-        duration: "122 хв",
-        description: "Фільм розповідає зворушливу історію про дружбу багатого аристократа-паралітика та молодого хлопця з передмістя, який звільнився з в'язниці."
+const FavoriteBookApp = () => {
+    const [isDarkTheme, setIsDarkTheme] = useState(false)
+    const book = {
+        bookName: "JavaScript: The Definitive Guide: Master the World's Most-Used Programming Language 7th Edition",
+        autor: "David Flanagan",
+        genre: "Reference work",
+        cover: "https://content2.rozetka.com.ua/goods/images/big/352576676.jpg",
+        pagesQuant: 704,
+        review: "JavaScript — це мова веб-програмування, яка сьогодні використовується більшою кількістю розробників програмного забезпечення, ніж будь-яка інша мова програмування. Протягом майже 25 років цей бестселер був основним посібником для програмістів на JavaScript. Сьоме видання повністю оновлено, щоб охопити версію JavaScript 2020, а нові розділи охоплюють класи, модулі, ітератори, генератори, Promises, async/await і метапрограмування. Усюди ви знайдете яскраві та захоплюючі приклади коду.\n" +
+            "\n" +
+            "Ця книга призначена для програмістів, які хочуть вивчити JavaScript, і для веб-розробників, які хочуть вивести своє розуміння та майстерність на новий рівень. Він починається з детального пояснення самої мови JavaScript знизу вгору. Потім він спирається на цю основу, щоб охопити веб-платформу та Node.js."
     };
+    useEffect(()=>{
+        console.log(`Тема: ${isDarkTheme ? "темна" : "світла"}`);
+    },[isDarkTheme]);
 
     return (
-        <div className="movie-container">
-            <h1>Мій улюблений фільм</h1>
-            <MovieCard {...movie} />
+        <div className={`book-container ${isDarkTheme ? "dark" : "light"}`}>
+            <div className={"theme-toggle"}>
+                <span>
+                    <img className="theme-icon" src={Sun} alt="sun" />
+                </span>
+                <div className="checkbox-wrapper-5">
+                    <div className="check">
+                        <input
+                            type="checkbox"
+                            id="check-5"
+                            checked={isDarkTheme}
+                            onChange={() => setIsDarkTheme(!isDarkTheme)}
+                        />
+                        <label htmlFor="check-5"></label>
+                    </div>
+                </div>
+                <span className="theme-icon">
+                    <img className="theme-icon" src={Moon} alt="moon" />
+                </span>
+
+            </div>
+
+
+            <h1>Моя улюблена книга</h1>
+            <BookCard {...book} isDarkTheme={isDarkTheme} />
         </div>
     );
 };
 
-export default FavoriteMovie;
+export default FavoriteBookApp;

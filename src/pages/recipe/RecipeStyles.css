@@ -1,36 +1,74 @@
-.pet-container {
+.dish-container.dark {
     text-align: center;
     padding: 2rem;
     font-family: 'Segoe UI', sans-serif;
-    background-color: #8e8e8e;
+    background-color: #3c3c3c;
+    min-height: 100vh;
+    color: white;
+}
+
+.dish-container.light {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e4e4e4;
     min-height: 100vh;
 }
 
-.pet-card {
+.dish-card.dark {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #ffffff;
+    background-color: #000000;
     border-radius: 10px;
     padding: 1.5rem;
     box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
     max-width: 600px;
     margin: 2rem auto;
 }
-
-.pet-photo {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 50%;
-    margin-bottom: 1rem;
+.dish-card.light {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e4e4e4;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 2rem auto;
+    border: black solid 1px;
 }
 
-.pet-info {
+.dish-photo {
+    width: 598px;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    object-position: 0px -67px;
+}
+
+.dish {
     text-align: left;
     width: 100%;
 }
 
-.pet-info p {
+.ingredients p {
     margin: 0.5rem 0;
+}
+.step-block {
+    margin-bottom: 1.5rem;
+}
+
+.step-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.step-photos img {
+    width: 160px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
 }

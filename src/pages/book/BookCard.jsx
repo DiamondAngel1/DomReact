@@ -1,18 +1,16 @@
-const MovieCard = ({ title, director, year, studio, poster, genre, duration, description }) => {
+const BookCard = ({bookName, autor, genre, cover, pagesQuant, review, isDarkTheme }) => {
     return (
-        <div className="movie-card">
-            <img src={poster} alt={title} className="movie-poster" />
-            <div className="movie-info">
-                <h2>{title}</h2>
-                <p><strong>Режисер:</strong> {director}</p>
-                <p><strong>Рік випуску:</strong> {year}</p>
-                <p><strong>Кіностудія:</strong> {studio}</p>
+        <div className={`book-card ${isDarkTheme ? "dark" : "light"}`}>
+            <img src={cover} alt={bookName} className="book-cover" />
+            <div className="book-info">
+                <h2>{bookName}</h2>
+                <p><strong>Автор:</strong> {autor}</p>
                 <p><strong>Жанр:</strong> {genre}</p>
-                <p><strong>Тривалість:</strong> {duration}</p>
-                <p><strong>Опис:</strong> {description}</p>
+                <p><strong>Кількість сторінок:</strong> {pagesQuant}</p>
+                <p><strong>Рецензія:</strong> {review}</p>
             </div>
         </div>
     );
 };
 
-export default MovieCard;
+export default BookCard;

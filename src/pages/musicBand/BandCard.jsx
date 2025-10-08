@@ -1,19 +1,38 @@
-import MyPhoto from "./me.jpg"
-const ProfileCard = ({ fullName, phone, email, city, experience, skills, bio }) => {
+const BandCard = ({ bandName, participants, albums, isDarkTheme }) => {
     return (
-        <div className="profile-card">
-            <img src={MyPhoto} alt={fullName} className="profile-photo" />
-            <div className="profile-info">
-                <h2>{fullName}</h2>
-                <p><strong>Місто:</strong> {city}</p>
-                <p><strong>Телефон:</strong> {phone}</p>
-                <p><strong>Email:</strong> {email}</p>
-                <p><strong>Досвід:</strong> {experience}</p>
-                <p><strong>Навички:</strong> {skills.join(", ")}</p>
-                <p><strong>Про себе:</strong> {bio}</p>
+        <div className={`profile-card ${isDarkTheme ? "dark" : "light"}`}>
+            <img src="https://pisni.ua/images/authors/large/zhadan-sobaky.png" alt={bandName} className="profile-photo" />
+            <div className="info">
+                <h2>{bandName}</h2>
+                <div className="section">
+                    <h3>Учасники</h3>
+                    <div className="participants">
+                        {
+                            participants.map((member, index) => (
+                                <div key={index} className="member">
+                                    <img src={member.photo} alt={member.name} className="member-photo"/>
+                                    <p>{member.name}</p>
+                                </div>
+                            ))
+                        }
+                    </div>
+                </div>
+                <div className="section">
+                    <h3>Альбоми</h3>
+                    <div className="albums">
+                        {
+                            albums.map((album, index) => (
+                                <div key={index} className="album" >
+                                    <img src={album.photo} alt={album.title} className="album-photo"/>
+                                    <p>{album.title}</p>
+                                </div>
+                            ))
+                        }
+                    </div>
+                </div>
             </div>
         </div>
     );
 };
 
-export default ProfileCard;
+export default BandCard;

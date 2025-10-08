@@ -14,9 +14,8 @@ const Header = () => {
                                 <li className="nav-item"><NavLink className="nav-link" aria-current="page"
                                                                   to="/">1 Завдання</NavLink></li>
                                 <li className="nav-item"><NavLink className="nav-link" aria-current="page"
-                                                               to="/personal">2 Завдання</NavLink></li>
-                                <li className="nav-item"><NavLink className="nav-link" to="/clock">3 Завдання</NavLink></li>
-                                <li className="nav-item"><NavLink className="nav-link" to="/pet">4 Завдання</NavLink></li>
+                                                               to="/musicBand">2 Завдання</NavLink></li>
+                                <li className="nav-item"><NavLink className="nav-link" to="/recipe">3 Завдання</NavLink></li>
                                 <li className="nav-item"><NavLink className="nav-link" to={"/nothing-here"}
                                                                aria-disabled="true"></NavLink></li>
                             </ul>

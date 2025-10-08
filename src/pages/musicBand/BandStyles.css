@@ -1,16 +1,24 @@
-.page-container {
+.page-container.dark {
     text-align: center;
     padding: 2rem;
     font-family: 'Segoe UI', sans-serif;
-    background-color: #8e8e8e;
+    background-color: #3c3c3c;
+    min-height: 100vh;
+    color: white;
+}
+.page-container.light {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e4e4e4;
     min-height: 100vh;
 }
 
-.profile-card {
+.profile-card.dark {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #ffffff;
+    background-color: #000000;
     border-radius: 10px;
     padding: 1.5rem;
     box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
@@ -18,19 +26,69 @@
     margin: 2rem auto;
 }
 
+.profile-card.light {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e4e4e4;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 2rem auto;
+    color: #000000;
+    border: black solid 1px;
+}
+
 .profile-photo {
-    width: 600px;
+    width: 598px;
     height: 300px;
     object-fit: cover;
     margin-bottom: 1rem;
     object-position: 0px -83px;
 }
 
-.profile-info {
+.info {
     text-align: left;
     width: 100%;
 }
 
-.profile-info p {
+.info p {
     margin: 0.5rem 0;
+}
+
+.band-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.section {
+    margin-top: 2rem;
+}
+
+.participants, .albums {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.member, .album {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+}
+
+.member-photo, .album-photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
 }
