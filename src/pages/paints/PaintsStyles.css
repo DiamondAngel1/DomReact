@@ -1,0 +1,88 @@
+.page-container.dark {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #3c3c3c;
+    min-height: 100vh;
+    color: white;
+}
+.page-container.light {
+    text-align: center;
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e4e4e4;
+    min-height: 100vh;
+}
+
+.profile-card.dark {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #000000;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.profile-card.light {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #e4e4e4;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 2rem auto;
+    color: #000000;
+    border: black solid 1px;
+}
+
+
+.info {
+    text-align: left;
+    width: 100%;
+}
+
+.info p {
+    margin: 0.5rem 0;
+}
+
+.band-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.section {
+    margin-top: 2rem;
+}
+
+.paints{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.paint {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+}
+
+.paint-photo{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    padding: 15px;
+}

@@ -2,20 +2,22 @@ import './App.css';
 import {Route, Routes} from 'react-router-dom';
 import Layout from "./components/layout/Layout";
 import NoMatch from "./pages/noMatch/NoMatch";
-import FavoriteBookApp from "./pages/book/FavoriteBookApp";
-import MusicBandApp from "./pages/musicBand/MusicBandApp";
 import ClockApp from "./pages/clock/ClockApp";
-import RecipeApp from "./pages/recipe/RecipeApp";
+import BiografyApp from "./pages/biografy/BiografyApp";
+import PaintApp from "./pages/popularPaint/PaintApp";
+import PaintsApp from "./pages/paints/PaintsApp";
+import PersonalPage from "./pages/personal/PersonalPage";
 
 function App() {
   return (
     <>
         <Routes>
             <Route path={"/"} element={<Layout/>}>
-                <Route index element={<FavoriteBookApp />}/>
-                <Route path={"musicBand"} element={<MusicBandApp />}/>
+                <Route index element={<BiografyApp />}/>
+                <Route path={"popularPaint"} element={<PaintApp />}/>
                 <Route path={"clock"} element={<ClockApp />}/>
-                <Route path={"recipe"} element={<RecipeApp />}/>
+                <Route path={"paints"} element={<PaintsApp />}/>
+                <Route path={"personal"} element={<PersonalPage />}/>
                 <Route path = "*" element={<NoMatch/>}/>
             </Route>
         </Routes>

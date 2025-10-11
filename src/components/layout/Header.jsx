@@ -12,10 +12,13 @@ const Header = () => {
                         <div className="collapse navbar-collapse" id="navbarCollapse">
                             <ul className="navbar-nav me-auto mb-2 mb-md-0">
                                 <li className="nav-item"><NavLink className="nav-link" aria-current="page"
-                                                                  to="/">1 Завдання</NavLink></li>
+                                                                  to="/">Біографія митця</NavLink></li>
                                 <li className="nav-item"><NavLink className="nav-link" aria-current="page"
-                                                               to="/musicBand">2 Завдання</NavLink></li>
-                                <li className="nav-item"><NavLink className="nav-link" to="/recipe">3 Завдання</NavLink></li>
+                                                               to="/popularPaint">Відома картина</NavLink></li>
+                                <li className="nav-item"><NavLink className="nav-link"
+                                                                  to="/paints">Збірка картин</NavLink></li>
+                                <li className="nav-item"><NavLink className="nav-link"
+                                                                  to="/personal">Персональна сторінка</NavLink></li>
                                 <li className="nav-item"><NavLink className="nav-link" to={"/nothing-here"}
                                                                aria-disabled="true"></NavLink></li>
                             </ul>
